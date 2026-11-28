@@ -28,7 +28,7 @@ header {
 .right1 p {
     font-weight: 600;
 }
-.right1 button {
+.btn1 {
     width: 140px;
     height: 40px;
     color: white;
@@ -39,11 +39,116 @@ header {
 }
 
 
+.section1 {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left2 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.left2 h1 {
+    font-size: 64px;
+    font-weight: 500;
+    color: #8BAC3E;
+}
+.left2 p {
+    font-size: 18px;
+    font-weight: 400;
+    color: grey;
+}
+.line1 {
+    display: flex;
+    gap: 20px;
+}
+.btn2 {
+    width: 100px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+}
+.otziv img {
+    width: 25%;
+}
+.otziv {
+    width: 300px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    margin-top: -130px;
+    margin-left: -50px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0px 2px 3px rgb(202, 201, 201);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.txt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.txt img {
+    width: 50%;
+}
+.txt h4 {
+    font-size: 14px;
+    font-weight: 600;
+}
+.txt p {
+    font-size: 12px;
+    font-weight: 400;
+    color: grey;
+}
+
+
 @media (max-width: 550px) {
     .center, .right1 p {
         display: none;
     }
     header img {
         width: 50%;
+    }
+    .section1 {
+        flex-direction: column-reverse;
+        margin-left: 40px;
+    }
+    .right2 img {
+        width: 60%;
+    }
+    .otziv_img {
+        width: 25% !important;
+    }
+    .right2 {
+        margin-top: 220px;
+    }
+    .txt img {
+        width: 50%;
+    }
+    .left2 h1 {
+        font-size: 40px;
+        position: relative;
+        top: -380px;
+    }
+    .otziv {
+        position: relative;
+        left: 100px;
+        top: 40px;
+    }
+    .left2 {
+        position: relative;
+        left: -30px;
+    }
+    .left2 p {
+        font-size: 16px;
     }
 }
